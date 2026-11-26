@@ -5,8 +5,8 @@
         "what_news": "- Support Landscape Orientation\n- Draw & export with Full HD Quality\n- Fix some bugs\n- Optimize performance.",
         "force_update": "true",
         "package_name": "com.banix.drawsketch.animationmaker",
-        "version_code": 100,
-        "version_name": "10.9",
+        "version_code": 101,
+        "version_name": "11.0",
         "new_package_name": "com.banix.drawsketch.animationmaker"
       }
     ]
