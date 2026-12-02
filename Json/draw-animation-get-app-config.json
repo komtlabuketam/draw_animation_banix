@@ -1,7 +1,46 @@
 {
   "data": {
     "app_config": {
-      "ad_flow_script": "CTR_SPAM"
+      "ad_flow_script": "CTR_SPAM",
+      "ad_key": [
+        { "name": "app_open_id", "isEnabled": "true" },
+        { "name": "app_open_id1", "isEnabled": "true" },
+        { "name": "app_open_id2", "isEnabled": "true" },
+        { "name": "inter_open_id", "isEnabled": "true" },
+        { "name": "inter_tut_id", "isEnabled": "true" },
+        { "name": "native_tut_id", "isEnabled": "true" },
+        { "name": "nativefull_tut_id", "isEnabled": "true" },
+        { "name": "inter_full_tut_id", "isEnabled": "true" },
+        { "name": "interfull_tutadd_id", "isEnabled": "true" },
+        { "name": "native_info_1_id", "isEnabled": "true" },
+        { "name": "native_info_2_id", "isEnabled": "true" },
+        { "name": "inter_language_id", "isEnabled": "true" },
+        { "name": "native_language_id", "isEnabled": "true" },
+        { "name": "native_language_1_id", "isEnabled": "true" },
+        { "name": "native_language_2_id", "isEnabled": "true" },
+        { "name": "nativefull_main_id", "isEnabled": "true" },
+        { "name": "inter_full_topics_id", "isEnabled": "true" },
+        { "name": "inter_full_home_id", "isEnabled": "true" },
+        { "name": "nativelapse_home_id", "isEnabled": "true" },
+        { "name": "inter_draw_id", "isEnabled": "true" },
+        { "name": "native_draw_id", "isEnabled": "true" },
+        { "name": "nativelapse_draw_bg_id", "isEnabled": "true" },
+        { "name": "collapse_draw_id", "isEnabled": "true" },
+        { "name": "native_popup_draw_id", "isEnabled": "true" },
+        { "name": "reward_export_id", "isEnabled": "true" },
+        { "name": "inter_crop_id", "isEnabled": "true" },
+        { "name": "banner_crop_id", "isEnabled": "true" },
+        { "name": "inter_list_template_id", "isEnabled": "true" },
+        { "name": "collapse_list_template_id", "isEnabled": "true" },
+        { "name": "nativelapse_setup_id", "isEnabled": "true" },
+        { "name": "nativelapse_share_id", "isEnabled": "true" },
+        { "name": "collapse_exit_id", "isEnabled": "true" },
+        { "name": "reward_unlock_id", "isEnabled": "true" },
+        { "name": "reward_sticker_id", "isEnabled": "true" },
+        { "name": "reward_pattern_id", "isEnabled": "true" },
+        { "name": "reward_font_id", "isEnabled": "true" },
+        { "name": "native_loading_id", "isEnabled": "true" }
+      ]
     }
   },
   "meta": {
